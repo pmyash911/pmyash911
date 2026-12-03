@@ -1,50 +1,32 @@
-# 👋 Hey, I'm Yash Patel
+# Yash Patel
 
-**Aspiring SOC Analyst · GRC & Security Compliance Analyst**
-B.S. Computing & Security Technology — Drexel University (2024) · Founder, Yalgar Consulting LLC · Dallas–Fort Worth, TX
+**Aspiring SOC Analyst · GRC / Security Compliance Analyst**
+B.S. Computing and Security Technology — Drexel University (2024) · Founder, Yalgar Consulting LLC · Dallas–Fort Worth, TX
 
-I build security work you can run, not just read: reproducible audit tooling, a home SOC, and a free Security+ course. Before security I managed a 50–100 person operations team at Amazon — incident discipline and audit thinking included.
+Background in operations management (Amazon, 50–100 person team, 2024–2025) moving into security. I am preparing for entry-level SOC Tier 1 and GRC / security compliance analyst roles, and I am currently studying for CompTIA Security+ (SY0-701).
 
-🔗 **All my links:** [yalgar.com](https://yalgar.com) · [LinkedIn](https://linkedin.com/in/yash-patelycc) · inquiry@yalgar.com
+Contact: [yalgar.com](https://yalgar.com) · [LinkedIn](https://linkedin.com/in/yash-patelycc) · inquiry@yalgar.com
 
-🧭 [At a glance](#-at-a-glance) · [Featured projects](#-featured-projects) · [Home SOC lab](#-home-soc-lab) · [Skills](#-skills) · [The course](#-the-free-security-course)
+## Projects
 
-## 🧭 At a glance
+- **[cis-docker-baseline-case-study](https://github.com/pmyash911/cis-docker-baseline-case-study)** — Read-only CIS Docker baseline audit: 14 controls, measured evidence, reproducible harness. Clone it and run the audit yourself.
+- **NIST CSF 2.0 assessment simulation** — Assessment of a simulated 45-person distributor, with findings mapped to the six CSF functions and a 90-day remediation roadmap. Write-up: [yalgar.com](https://yalgar.com)
+- **Web application surface audit** — Surface mapping and security-header hardening across five staging environments I own, with before/after results.
+- **Security+ course** — A free 12-lesson SY0-701 course (lesson notes, original practice questions, cheat sheets, podcast) that I built while studying: [yalgar.com/learn/security-plus](https://yalgar.com/learn/security-plus). Questions are written from the official exam objectives.
 
-- **Targeting:** entry-level SOC Tier 1 and GRC / security compliance analyst roles (open to cyber-adjacent IT roles that lead into security)
-- **Certification:** CompTIA Security+ SY0-701 — exam sprint in progress
-- **Day work:** Yalgar Consulting LLC — security risk assessments (NIST CSF / CIS), vendor & supply-chain reviews, web application reviews
-- **Background:** Amazon operations manager (2024–2025), 50–100 person team; worked with Loss Prevention & QA on inventory-leakage response; Lean methods
-- **Cares about:** evidence over claims, reproducible labs, free security education
+## Home SOC lab
 
-## ⭐ Featured projects
+Splunk Enterprise running on my Mac, taking in telemetry from my home network. Work so far: a dashboard built on the Splunk BOTS v3 dataset that walks through one incident — a leaked AWS key, 646 attacker API calls with no successful mutations, failed RunInstances attempts across 15 regions, and 46 blocked JSCoinminer events. Next steps are DNS logging into Splunk and a Zeek sensor.
 
-- **[cis-docker-baseline-case-study](https://github.com/pmyash911/cis-docker-baseline-case-study)** — read-only CIS Docker baseline audit and case study: 14 controls, measured evidence, reproducible harness. Clone it and run the audit yourself.
-- **NIST CSF 2.0 Assessment Simulation** — full assessment of a simulated 45-person distributor: function-by-function findings and a 90-day remediation roadmap. Case study on [yalgar.com](https://yalgar.com).
-- **Web Application Surface Audit & Header Hardening** — surface mapping and security-header hardening across 5 staging environments, with before/after evidence.
-- **Free Security+ SY0-701 Course** — 12 lessons, original practice questions, cheat sheets, and a podcast series, live at [yalgar.com/learn/security-plus](https://yalgar.com/learn/security-plus). Written from the official exam objectives — no dumps, ever.
+## Skills
 
-## 🧪 Home SOC lab
-
-- **SIEM:** Splunk Enterprise on macOS, ingesting home-network telemetry (eero mesh)
-- **Incident work:** built a BOTS v3 "SOC Overview" dashboard telling one attack end to end — a leaked AWS key, 646 attacker API calls, 0 successful mutations, failed RunInstances across 15 regions, and 46 JSCoinminer blocks
-- **Roadmap:** DNS logging (Pi-hole/AdGuard) into Splunk, then a Zeek sensor on a mirrored port
-
-## 🛠 Skills
-
-- **Frameworks & GRC:** NIST CSF 2.0, CIS Controls, risk registers, vendor / third-party risk, control mapping, audit evidence, remediation roadmaps
+- **GRC:** NIST CSF 2.0, CIS Controls, risk registers, vendor and third-party risk reviews, control mapping, remediation roadmaps
 - **SOC:** Splunk (SPL, dashboards), log analysis, incident triage, MITRE ATT&CK concepts
-- **Technical:** Docker, Linux / POSIX shell, Git & GitHub, Cloudflare (DNS, Workers, R2), web security headers
+- **Technical:** Docker, Linux and POSIX shell, Git and GitHub, Cloudflare (DNS, Workers, R2), HTTP security headers
 
-## 🎓 The free Security+ course
+## Work
 
-I'm documenting my own Security+ sprint as a free course anyone can use: one lesson per topic block with notes, a podcast episode, the Professor Messer video (credited), an original-questions quiz, and a cheat sheet. Start here: [yalgar.com/learn/security-plus](https://yalgar.com/learn/security-plus)
+- **Yalgar Consulting LLC** (2026– ) — Security risk assessments (NIST CSF / CIS), vendor and supply-chain reviews, web application reviews
+- **Amazon** (2024–2025) — Operations manager for a 50–100 person team; worked with Loss Prevention and QA on inventory-leakage response
 
-## 📫 Say hi
-
-Open to SOC / GRC opportunities and security conversations — [LinkedIn](https://linkedin.com/in/yash-patelycc) is fastest, or inquiry@yalgar.com.
-
----
-*Every project here is my own lab work on systems I own or simulated environments — no client data, no exam dumps.*
-
-🔐 Security | 🛡 GRC | 🧪 Labs | 🎓 Teaching
+All projects here are my own work, run on systems I own or on simulated environments. No client data.
